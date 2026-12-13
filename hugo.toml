@@ -3,7 +3,7 @@ languageCode = 'en'
 title = 'Sebastian Martschat'
 
 [params]
-  description = "Senior Digital Expert at BASF, specializing in Natural Language Processing and Artificial Intelligence"
+  description = "Senior expert at BASF, working on artificial intelligence"
   author = "Sebastian Martschat"
   email = "sebastian.martschat (at) gmail.com"
   googleScholar = "https://scholar.google.de/citations?user=mcWzhdcAAAAJ"

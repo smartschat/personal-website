@@ -19,25 +19,27 @@
     <div class="publication">
         <div class="publication-title">{{ .title }}</div>
         <div class="publication-authors">{{ .authors }}</div>
-        <div class="publication-venue">{{ .assignee }}, {{ .id }}, Published {{ .date }}</div>
+        <div class="publication-venue">{{ .assignee }}, {{ .id }}, {{ if .granted }}Granted{{ else }}Published{{ end }} {{ .date }}</div>
         <div class="publication-links">
             <a href="{{ .url }}">Patent</a>
         </div>
     </div>
     {{ end }}
 {{ else if eq .Section "software" }}
-    <h2>Research</h2>
+    <h2>Projects</h2>
+    <p>Tools and side projects I built for my own use, mostly developed with AI coding assistants.</p>
+    {{ range .Site.Data.software.projects }}
+    <div class="software-item">
+        <h3><a href="{{ .url }}">{{ .name }}: {{ .title }}</a></h3>
+        <p>{{ .description | markdownify }}</p>
+    </div>
+    {{ end }}
+    <h2>Research Software</h2>
+    <p>Software from my PhD and postdoc research.</p>
     {{ range .Site.Data.software.research }}
     <div class="software-item">
         <h3><a href="{{ .url }}">{{ .name }}: {{ .title }}</a></h3>
-        {{ .description | markdownify }}
-    </div>
-    {{ end }}
-    <h2>Personal Projects</h2>
-    {{ range .Site.Data.software.personal }}
-    <div class="software-item">
-        <h3><a href="{{ .url }}">{{ .name }}: {{ .title }}</a></h3>
-        <p>{{ .description }}</p>
+        <p>{{ .description | markdownify }}</p>
     </div>
     {{ end }}
 {{ end }}

@@ -23,8 +23,8 @@ This is a Hugo static site for a personal academic/professional website.
 
 Content for publications, patents, and software is stored in YAML files under `data/`:
 - `data/publications.yaml` - Academic publications (title, authors, venue, links)
-- `data/patents.yaml` - Patents (title, authors, assignee, id, date, url)
-- `data/software.yaml` - Software projects, organized into `research` and `personal` sections
+- `data/patents.yaml` - Patents (title, authors, assignee, id, date, url, optional `granted: true`)
+- `data/software.yaml` - Software projects, organized into `projects` and `research` sections
 
 The `layouts/_default/list.html` template renders these data files based on the section (publications, patents, or software).
 
