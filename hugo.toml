@@ -1,5 +1,5 @@
 baseURL = 'https://smartschat.de/'
-languageCode = 'en'
+locale = 'en'
 title = 'Sebastian Martschat'
 
 [params]

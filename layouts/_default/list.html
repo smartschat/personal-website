@@ -4,7 +4,7 @@
 {{ .Content }}
 
 {{ if eq .Section "publications" }}
-    {{ range .Site.Data.publications }}
+    {{ range hugo.Data.publications }}
     <div class="publication">
         <div class="publication-title">{{ .title }}</div>
         <div class="publication-authors">{{ .authors }}</div>
@@ -15,7 +15,7 @@
     </div>
     {{ end }}
 {{ else if eq .Section "patents" }}
-    {{ range .Site.Data.patents }}
+    {{ range hugo.Data.patents }}
     <div class="publication">
         <div class="publication-title">{{ .title }}</div>
         <div class="publication-authors">{{ .authors }}</div>
@@ -28,7 +28,7 @@
 {{ else if eq .Section "software" }}
     <h2>Projects</h2>
     <p>Tools and side projects I built for my own use, mostly developed with AI coding assistants.</p>
-    {{ range .Site.Data.software.projects }}
+    {{ range hugo.Data.software.projects }}
     <div class="software-item">
         <h3><a href="{{ .url }}">{{ .name }}: {{ .title }}</a></h3>
         <p>{{ .description | markdownify }}</p>
@@ -36,7 +36,7 @@
     {{ end }}
     <h2>Research Software</h2>
     <p>Software from my PhD and postdoc research.</p>
-    {{ range .Site.Data.software.research }}
+    {{ range hugo.Data.software.research }}
     <div class="software-item">
         <h3><a href="{{ .url }}">{{ .name }}: {{ .title }}</a></h3>
         <p>{{ .description | markdownify }}</p>
