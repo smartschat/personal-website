@@ -1,31 +1,45 @@
 projects:
   - name: "docstore"
     title: "self-hosted document management"
-    url: "https://github.com/smartschat/docstore"
     description: "A document management system with OCR, semantic search, and LLM-based data extraction. Runs on a Raspberry Pi with local embeddings and Ollama."
+    links:
+      - label: "GitHub"
+        url: "https://github.com/smartschat/docstore"
 
   - name: "silicon-lattice"
     title: "3D-printable silicon crystal model"
-    url: "https://github.com/smartschat/silicon-lattice"
-    description: "A plug-together model of the silicon crystal lattice with removable electrons and boron and phosphorus dopant atoms. Ready-to-print profiles are available on [MakerWorld](https://makerworld.com/en/models/3505556-plug-together-silicon-lattice-with-dopant-atoms)."
+    description: "A plug-together model of the silicon crystal lattice with removable electrons and boron and phosphorus dopant atoms."
+    links:
+      - label: "GitHub"
+        url: "https://github.com/smartschat/silicon-lattice"
+      - label: "MakerWorld"
+        url: "https://makerworld.com/en/models/3505556-plug-together-silicon-lattice-with-dopant-atoms"
 
   - name: "finance-dashboard"
     title: "personal finance analytics"
-    url: "https://github.com/smartschat/finance-dashboard"
     description: "A local dashboard for analyzing DKB bank exports, with automatic transaction categorization, spending trends, and investment tracking. Built with Streamlit."
+    links:
+      - label: "GitHub"
+        url: "https://github.com/smartschat/finance-dashboard"
 
 research:
   - name: "cort"
     title: "coreference resolution toolkit"
-    url: "https://github.com/smartschat/cort"
     description: "A toolkit for coreference resolution and error analysis, implementing the models and methods from several of my papers and my PhD thesis."
+    links:
+      - label: "GitHub"
+        url: "https://github.com/smartschat/cort"
 
   - name: "tilse"
     title: "timeline summarization and evaluation"
-    url: "https://github.com/smartschat/tilse"
     description: "A library for evaluating and predicting timeline summaries, implementing the metrics and models from our EACL'17 and CoNLL'18 papers."
+    links:
+      - label: "GitHub"
+        url: "https://github.com/smartschat/tilse"
 
   - name: "art"
     title: "approximate randomization testing"
-    url: "https://github.com/smartschat/art"
     description: "Significance testing for corpus-wide differences in F1 score or accuracy."
+    links:
+      - label: "GitHub"
+        url: "https://github.com/smartschat/art"

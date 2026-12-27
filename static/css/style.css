@@ -160,12 +160,8 @@ a:hover {
     margin-bottom: 0.5rem;
 }
 
-.software-item h3 a {
-    color: var(--text-color);
-}
-
-.software-item h3 a:hover {
-    color: var(--link-color);
+.software-item p {
+    margin-bottom: 0.5rem;
 }
 
 
