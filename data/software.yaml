@@ -17,7 +17,7 @@ projects:
 
   - name: "finance-dashboard"
     title: "personal finance analytics"
-    description: "A local dashboard for analyzing DKB bank exports, with automatic transaction categorization, spending trends, and investment tracking. Built with Streamlit."
+    description: "A local dashboard for analyzing exports from the German bank DKB, with automatic transaction categorization, spending trends, and investment tracking. Built with Streamlit."
     links:
       - label: "GitHub"
         url: "https://github.com/smartschat/finance-dashboard"
