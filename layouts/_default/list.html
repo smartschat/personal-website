@@ -27,7 +27,7 @@
     {{ end }}
 {{ else if eq .Section "software" }}
     <h2>Projects</h2>
-    <p>Tools and side projects I built for my own use, mostly developed with AI coding assistants.</p>
+    <p>Tools and side projects, mostly developed with AI coding assistants.</p>
     {{ range hugo.Data.software.projects }}
     <div class="software-item">
         <h3>{{ .name }}: {{ .title }}</h3>

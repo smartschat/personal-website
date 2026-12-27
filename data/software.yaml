@@ -22,6 +22,13 @@ projects:
       - label: "GitHub"
         url: "https://github.com/smartschat/finance-dashboard"
 
+  - name: "Wiesenkick"
+    title: "soccer golf game"
+    description: "A soccer golf game for one to four players sharing one controller. Originally made for my kids, now with a public version that runs in the browser, on Windows, and on macOS."
+    links:
+      - label: "itch.io"
+        url: "https://smartschat.itch.io/wiesenkick"
+
 research:
   - name: "cort"
     title: "coreference resolution toolkit"
